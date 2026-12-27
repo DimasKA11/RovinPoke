@@ -1,0 +1,127 @@
+/* Halaman utama: background, header, filter, dan kartu. */
+
+/* Komponen Background */
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Mulai dari bawah layar; animasi "naik" yang membawanya ke atas */
+.background .pokeball {
+  position: absolute;
+  top: 100%;
+  color: rgb(200 32 47 / 0.2);
+}
+
+.background .pokeball:nth-child(even) {
+  color: rgb(40 80 130 / 0.18);
+}
+
+/* Komponen Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px max(16px, calc((100% - 1080px) / 2));
+  color: #fff;
+  background: var(--red);
+  border-bottom: 4px solid #8f1220;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+}
+
+.header input {
+  flex: 1 1 220px;
+  max-width: 360px;
+  padding: 10px 14px;
+  color: var(--ink);
+  background: #fff;
+  border: 0;
+  border-radius: 8px;
+}
+
+.header .button {
+  margin-left: auto;
+  color: var(--ink);
+}
+
+.header :focus-visible {
+  outline-color: #fff;
+}
+
+.lens {
+  width: 36px;
+  height: 36px;
+  background: radial-gradient(circle at 35% 35%, #fff 0 12%, #5cc4ee 14%, #1b7fb5);
+  border: 3px solid #fff;
+  border-radius: 50%;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Komponen FilterBar */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.type-select {
+  text-transform: capitalize;
+}
+
+/* Komponen PokemonList */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  cursor: pointer;
+  /* Sedikit tembus pandang, supaya Pokéball di belakang ikut terlihat */
+  background: rgb(255 255 255 / 0.8);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.card:hover {
+  border-color: var(--red);
+}
+
+.card img {
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.number {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.name {
+  font-weight: 600;
+}

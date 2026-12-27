@@ -1,0 +1,85 @@
+/* Warna utama, reset, dan bentuk yang dipakai di banyak tempat (tombol, Pokéball). */
+
+:root {
+  --red: #c8202f;
+  --ink: #1d2430;
+  --muted: #5a6475;
+  --line: #d5dbe3;
+  --page: #eef1f5;
+  --card: #fff;
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--page);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #1769c2;
+  outline-offset: 2px;
+}
+
+.button {
+  padding: 8px 14px;
+  cursor: pointer;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+select.button {
+  max-width: 100%;
+}
+
+.button:hover {
+  border-color: var(--ink);
+}
+
+.button[aria-pressed='true'] {
+  color: #fff;
+  background: var(--red);
+  border-color: var(--red);
+}
+
+/* Siluet Pokéball: warnanya dari `color`, ukurannya dari `width` */
+.pokeball {
+  display: inline-block;
+  width: 20px;
+  aspect-ratio: 1;
+  background: currentColor;
+  mask: url('../assets/pokeball.svg') center / contain no-repeat;
+}
+
+.loading {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.loading .pokeball {
+  color: var(--red);
+}

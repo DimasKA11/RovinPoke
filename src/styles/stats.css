@@ -1,0 +1,65 @@
+/* Komponen StatChart: grafik segi enam dan batang. */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px 16px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.radar {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.radar text {
+  font-size: 12px;
+  fill: var(--muted);
+}
+
+.radar-ring {
+  fill: none;
+  stroke: var(--line);
+}
+
+.radar-shape polygon {
+  fill: var(--type);
+  fill-opacity: 0.6;
+  stroke: var(--type-dark);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.radar-dot {
+  fill: var(--type-dark);
+  stroke: var(--card);
+  stroke-width: 2;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: 60px 32px 1fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.bars strong {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar {
+  height: 10px;
+  overflow: hidden;
+  background: var(--page);
+  border-radius: 4px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--type-dark);
+  border-radius: 0 4px 4px 0;
+}

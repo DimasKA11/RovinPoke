@@ -1,0 +1,22 @@
+/*
+ * Warna tiap tipe Pokémon. Elemen dengan data-type="fire" mendapat --type warna api.
+ * Pakai warna muda, supaya tulisan gelap di atasnya tetap terbaca.
+ */
+[data-type='normal'] { --type: #d3d1c0; }
+[data-type='fire'] { --type: #ffb088; }
+[data-type='water'] { --type: #a3c4fa; }
+[data-type='electric'] { --type: #fbdf6b; }
+[data-type='grass'] { --type: #a6dc8c; }
+[data-type='ice'] { --type: #b5e6e6; }
+[data-type='fighting'] { --type: #eda39e; }
+[data-type='poison'] { --type: #dba6da; }
+[data-type='ground'] { --type: #ecd596; }
+[data-type='flying'] { --type: #cbbdf8; }
+[data-type='psychic'] { --type: #ffb0c8; }
+[data-type='bug'] { --type: #cfda6a; }
+[data-type='rock'] { --type: #d8c988; }
+[data-type='ghost'] { --type: #beaad6; }
+[data-type='dragon'] { --type: #b59bfb; }
+[data-type='dark'] { --type: #bfae9f; }
+[data-type='steel'] { --type: #d3d3e2; }
+[data-type='fairy'] { --type: #f3c0d0; }

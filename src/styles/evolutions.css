@@ -1,0 +1,57 @@
+/* Komponen Evolutions: jalur evolusi di pop-up. */
+
+.evolutions {
+  display: grid;
+  gap: 8px;
+}
+
+.evolutions-short {
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.evolutions li {
+  display: flex;
+  align-items: center;
+}
+
+.evolution {
+  display: flex;
+  flex: 0 0 64px;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 10px;
+}
+
+.evolution:hover {
+  background: var(--page);
+}
+
+.evolution[aria-current] {
+  border-color: var(--ink);
+}
+
+.evolution-how {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  font-size: 0.75rem;
+  line-height: 1.3;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (min-width: 720px) {
+  .evolution {
+    flex-basis: 76px;
+  }
+}

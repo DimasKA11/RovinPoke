@@ -1,0 +1,8 @@
+/* Daftar semua file tampilan. Dipanggil dari main.tsx. */
+@import './base.css';
+@import './layout.css';
+@import './dialog.css';
+@import './stats.css';
+@import './evolutions.css';
+@import './types.css';
+@import './animations.css';
